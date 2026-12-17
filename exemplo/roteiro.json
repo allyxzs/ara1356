@@ -1,0 +1,65 @@
+{
+  "start": {
+    "x_km": 0,
+    "y_km": 0
+  },
+  "speed_kmh": 25,
+  "stops": [
+    {
+      "name": "Oficina do Barro Vivo",
+      "craft": "ceramics",
+      "x_km": 2.0,
+      "y_km": 1.0,
+      "visit_min": 45,
+      "story": 88
+    },
+    {
+      "name": "Casa das Rendeiras",
+      "craft": "lace",
+      "x_km": 5.5,
+      "y_km": 3.0,
+      "visit_min": 40,
+      "story": 94
+    },
+    {
+      "name": "Atelie da Palha",
+      "craft": "basketry",
+      "x_km": 4.0,
+      "y_km": 6.5,
+      "visit_min": 35,
+      "story": 76
+    },
+    {
+      "name": "Luteria do Rio",
+      "craft": "luthiery",
+      "x_km": 8.0,
+      "y_km": 7.0,
+      "visit_min": 50,
+      "story": 91
+    },
+    {
+      "name": "Tecelagem da Serra",
+      "craft": "weaving",
+      "x_km": 10.5,
+      "y_km": 4.5,
+      "visit_min": 45,
+      "story": 85
+    },
+    {
+      "name": "Pedra-Sabao do Alto",
+      "craft": "stone carving",
+      "x_km": 12.0,
+      "y_km": 8.5,
+      "visit_min": 30,
+      "story": 72
+    },
+    {
+      "name": "Bonecas da Praca",
+      "craft": "dollmaking",
+      "x_km": 7.0,
+      "y_km": 1.5,
+      "visit_min": 25,
+      "story": 68
+    }
+  ]
+}
