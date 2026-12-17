@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 474" font-family="sans-serif">
+<rect width="900" height="100%" fill="#211809"/>
+<text x="40" y="48" font-size="26" font-weight="bold" fill="#f7f2ea">ARA 1356 — Craft Guide · cumulative km</text>
+<text x="40" y="96" font-size="16" fill="#e8dccb">Oficina do Barro Vivo</text>
+<rect x="340" y="76" width="35" height="26" rx="8" fill="#e8a33d"/>
+<text x="387" y="96" font-size="16" font-weight="bold" fill="#f7f2ea">2.2</text>
+<text x="40" y="150" font-size="16" fill="#e8dccb">Casa das Rendeiras</text>
+<rect x="340" y="130" width="100" height="26" rx="8" fill="#f5d76e"/>
+<text x="452" y="150" font-size="16" font-weight="bold" fill="#f7f2ea">6.3</text>
+<text x="40" y="204" font-size="16" fill="#e8dccb">Bonecas da Praca</text>
+<rect x="340" y="184" width="133" height="26" rx="8" fill="#e8a33d"/>
+<text x="485" y="204" font-size="16" font-weight="bold" fill="#f7f2ea">8.4</text>
+<text x="40" y="258" font-size="16" fill="#e8dccb">Tecelagem da Serra</text>
+<rect x="340" y="238" width="207" height="26" rx="8" fill="#f5d76e"/>
+<text x="559" y="258" font-size="16" font-weight="bold" fill="#f7f2ea">13.0</text>
+<text x="40" y="312" font-size="16" fill="#e8dccb">Luteria do Rio</text>
+<rect x="340" y="292" width="263" height="26" rx="8" fill="#e8a33d"/>
+<text x="615" y="312" font-size="16" font-weight="bold" fill="#f7f2ea">16.5</text>
+<text x="40" y="366" font-size="16" fill="#e8dccb">Atelie da Palha</text>
+<rect x="340" y="346" width="328" height="26" rx="8" fill="#f5d76e"/>
+<text x="680" y="366" font-size="16" font-weight="bold" fill="#f7f2ea">20.6</text>
+<text x="40" y="420" font-size="16" fill="#e8dccb">Pedra-Sabao do Alto</text>
+<rect x="340" y="400" width="460" height="26" rx="8" fill="#e8a33d"/>
+<text x="812" y="420" font-size="16" font-weight="bold" fill="#f7f2ea">28.8</text>
+</svg>
